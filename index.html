@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'nonce--m6BI6ZDxJ2EOUrAc8KWEA'; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<title>Protected page</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9ebe2,#121712);--panel:light-dark(#f6f7f1,#1a211b);--ink:light-dark(#1b2019,#e6e9de);--mut:light-dark(#5a6357,#9aa595);--line:light-dark(#c9cebf,#2e382f);--red:light-dark(#b3261e,#ef5a4c)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+.gate{min-height:100vh;display:grid;place-items:center;padding:24px 16px}
+.gcard{width:min(100%,400px);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px 22px;display:grid;gap:12px}
+.gcard h1{font-size:28px;line-height:1.2;margin:0}.gl{font-size:15px;color:var(--mut)}.gpw{display:flex;gap:8px}
+.gpw input{flex:1;font:16px ui-monospace,Menlo,monospace;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.gcard button,.glang select{min-height:46px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:500 16px system-ui,sans-serif}
+.gcard .gbtn{background:var(--ink);color:var(--bg);font-weight:600}.gbtn[disabled]{opacity:.55}
+.gmsg{min-height:24px;margin:0;color:var(--red);font-size:15px}.gmsg.wait{color:var(--mut)}
+.glang{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="gate"><form id="gform" class="gcard">
+<h1 id="g_t">Protected page</h1>
+<label class="gl" for="gpw" id="g_p">Password</label>
+<div class="gpw"><input id="gpw" dir="ltr" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" required><button type="button" id="gshow">Show</button></div>
+<button type="submit" id="gopen" class="gbtn">Open</button>
+<p id="gmsg" class="gmsg" role="status" aria-live="polite"></p>
+<label class="glang"><span id="g_l">Language</span><select id="glang"></select></label>
+</form></div>
+<script src="a.js?v=509448d7"></script>
+<script src="main.js?v=509448d7" nonce="-m6BI6ZDxJ2EOUrAc8KWEA"></script>
+</body>
+</html>
